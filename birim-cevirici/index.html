@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Birim Dönüştürücü</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <h1>Birim Dönüştürücü</h1>
+        
+        <label for="category">Kategori Seçin:</label>
+        <select id="category">
+            <option value="length">Uzunluk</option>
+            <option value="weight">Ağırlık</option>
+            <option value="volume">Hacim</option>
+        </select>
+        
+        <div class="converter">
+            <div class="input-group">
+                <input type="number" id="inputValue" placeholder="Değer girin" />
+                <select id="inputUnit"></select>
+            </div>
+
+            <div class="arrow">→</div>
+
+            <div class="input-group">
+                <input type="text" id="outputValue" readonly />
+                <select id="outputUnit"></select>
+            </div>
+        </div>
+
+        <button id="convertBtn">Dönüştür</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
